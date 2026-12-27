@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Версия OptiCraft и игровые реестры мобов, инструментов и блоков.">
+<meta name="theme-color" content="#141817">
+<title>OptiCraft — реестры игры</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="data/version.js"></script>
+<script defer src="data/catalog.js"></script>
+<script defer src="data/portraits.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="shell header-inner">
+    <a class="brand" href="#home" aria-label="OptiCraft — главная"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Opti<span>Craft</span></span></a>
+    <nav aria-label="Навигация" id="navigation">
+      <a href="#home" data-route="home">Главная</a><a href="#mobs" data-route="mobs">Мобы</a><a href="#tools" data-route="tools">Инструменты</a><a href="#blocks" data-route="blocks">Блоки</a>
+    </nav>
+    <span class="header-version"><span class="dot"></span><span id="header-version">—</span></span>
+  </div>
+</header>
+<main class="shell" id="app" tabindex="-1"></main>
+<footer class="shell footer"><span>OptiCraft</span><a href="https://github.com/Sashakrm/OptiCraft" target="_blank" rel="noopener noreferrer">Исходный проект ↗</a><span>Данные из игрового реестра</span></footer>
+<noscript>Для просмотра реестров необходимо включить JavaScript.</noscript>
+</body>
+</html>

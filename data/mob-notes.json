@@ -1,0 +1,11 @@
+{
+  "boss_knight": {"damage":"13–43","features":["Урон за контакт зависит от техники: взмах 19; двойной взмах 14 за контакт; удар в землю 29; таран 28; прыжок 34; ударная волна 32; вращение 13; ярость 43.","Учитываются отдельные окна атаки и фазы."],"source":"src/mobs/Boss.cpp; src/mobs/Knight_Ai.cpp"},
+  "boss_colossus":{"damage":"7–12","features":["Удары по 7–12 HP; двойной взмах состоит из двух контактов."]},
+  "boss_stalker":{"damage":"5–6","features":["Телепортируется и применяет комбинации ударов."]},
+  "boss_watch":{"damage":"5–7","features":["Урон 5 HP; при половине здоровья и ниже — 7 HP."]},
+  "boss_sun":{"damage":"4–14","features":["Диапазон до модификатора sun_power; отдельные приёмы и фазы.","Руки можно уничтожать; ядро доступно для нанесения урона."],"source":"src/mobs/Boss.cpp; src/mobs/Boss_Choreography.h"},
+  "boss_moon":{"damage":"7–10","features":["Ветряные клинки: 7, 8 или 10 HP.","Базовое здоровье ядра; спутники имеют отдельное здоровье."],"source":"src/mobs/Boss.cpp; src/mobs/Celestial_Boss_Rules.h"},
+  "honey_badger":{"resistances":["Иммунитет к яду","Физический урон ×0,40 (−60%)","Урон от падения ×0,20 (−80%)"],"features":["Автономная боевая логика.","При отдыхе восстанавливает здоровье; скорость восстановления 4 HP/с."],"source":"src/mobs/Aquatic_Mob.h; src/mobs/Honey_Badger_Rules.h"},
+  "ashen_wolf":{"damage":4,"features":["Приручается; охотится на животных и скелетов, отвечает на угрозу.","Указан урон охоты из Wild_Predation."],"source":"src/mobs/Aquatic_Mob.h; src/mobs/Wild_Predation.h"},
+  "dappled_ocelot":{"damage":3,"features":["Охотится на мелких животных; указан урон охоты."],"source":"src/mobs/Aquatic_Mob.h; src/mobs/Wild_Predation.h"}
+}
