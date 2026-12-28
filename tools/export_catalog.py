@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Export the public catalog from an OptiCraft checkout. Python standard library only."""
 import argparse,json,re,shutil
+from hashlib import sha256
 from pathlib import Path
 parser=argparse.ArgumentParser()
 parser.add_argument('game',type=Path,help='OptiCraft root containing VERSION, assets and src')
@@ -131,7 +132,14 @@ assert all(m['health'] is not None for m in mobs), [(m['id'],m['health']) for m 
 assert len(blocks)==sum(not b.get('item') for b in raw)
 assert len({b['id'] for b in raw})==len(raw)
 write_js(site/'data/version.js','GAME_VERSION',{'version':read('VERSION').strip(),'source':'VERSION · каталог исходников','renderer':'Vulkan','engine':'HARDBDSM'})
-write_js(site/'data/catalog.js','GAME_CATALOG',{'mobs':mobs,'tools':sorted(tools,key=lambda x:x['id']),'blocks':sorted(blocks,key=lambda x:x['id'])})
+catalog_path=site/'data/catalog.js'
+write_js(catalog_path,'GAME_CATALOG',{'mobs':mobs,'tools':sorted(tools,key=lambda x:x['id']),'blocks':sorted(blocks,key=lambda x:x['id'])})
+index=site/'index.html'
+if index.is_file():
+ html=index.read_text(encoding='utf-8')
+ version=sha256(catalog_path.read_bytes()).hexdigest()[:12]
+ updated=re.sub(r'src="data/catalog\.js(?:\?v=[^"]*)?"',f'src="data/catalog.js?v={version}"',html)
+ if updated!=html:index.write_text(updated,encoding='utf-8')
 shutil.copyfile(game/'assets/texture/texture_atlas.png',site/'assets/texture_atlas.png')
 for filename in ['LICENSE','ADDITIONAL_TERMS.md']:
  if (game/filename).exists():shutil.copyfile(game/filename,site/('SOURCE_'+filename))
