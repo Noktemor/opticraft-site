@@ -122,8 +122,10 @@ add('snow_aurochs_calf','Snow Aurochs Calf','Мирные',config.get('Cold_Fami
 # Optional hand-edited supplemental facts, keyed by the stable catalog ID.
 override=site/'data/mob-notes.json'
 if override.exists():
+ notes=json.loads(override.read_text(encoding='utf-8'))
+ mobs=[m for m in mobs if not notes.get(m['id'],{}).get('hidden')]
  for m in mobs:
-  m.update(json.loads(override.read_text()).get(m['id'],{}))
+  m.update(notes.get(m['id'],{}))
 assert len({m['id'] for m in mobs})==len(mobs)
 assert all(m['health'] is not None for m in mobs), [(m['id'],m['health']) for m in mobs if m['health'] is None]
 assert len(blocks)==sum(not b.get('item') for b in raw)

@@ -1059,34 +1059,6 @@ window.GAME_CATALOG = {
       "habitat": "Суша"
     },
     {
-      "id": "boss_colossus",
-      "name": "Stone Colossus",
-      "label": "Каменный колосс",
-      "category": "Боссы",
-      "health": 200.0,
-      "damage": "7–12",
-      "model": "zombie",
-      "source": "src/mobs/Boss.cpp",
-      "resistances": [],
-      "features": [
-        "Удары по 7–12 HP; двойной взмах состоит из двух контактов."
-      ]
-    },
-    {
-      "id": "boss_stalker",
-      "name": "Shadow Stalker",
-      "label": "Теневой преследователь",
-      "category": "Боссы",
-      "health": 120.0,
-      "damage": "5–6",
-      "model": "skeleton",
-      "source": "src/mobs/Boss.cpp",
-      "resistances": [],
-      "features": [
-        "Телепортируется и применяет комбинации ударов."
-      ]
-    },
-    {
       "id": "boss_knight",
       "name": "Knight",
       "label": "Рыцарь",
