@@ -1040,7 +1040,7 @@ window.GAME_CATALOG = {
       "id": "honey_badger",
       "name": "Honey Badger",
       "label": "Медоед",
-      "category": "Нейтральные",
+      "category": "Боссы",
       "health": 100.0,
       "damage": 7.0,
       "model": "honey_badger",

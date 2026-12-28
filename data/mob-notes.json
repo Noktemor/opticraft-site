@@ -5,7 +5,7 @@
   "boss_watch":{"damage":"5–7","features":["Урон 5 HP; при половине здоровья и ниже — 7 HP."]},
   "boss_sun":{"damage":"4–14","features":["Диапазон до модификатора sun_power; отдельные приёмы и фазы.","Руки можно уничтожать; ядро доступно для нанесения урона."],"source":"src/mobs/Boss.cpp; src/mobs/Boss_Choreography.h"},
   "boss_moon":{"damage":"7–10","features":["Ветряные клинки: 7, 8 или 10 HP.","Базовое здоровье ядра; спутники имеют отдельное здоровье."],"source":"src/mobs/Boss.cpp; src/mobs/Celestial_Boss_Rules.h"},
-  "honey_badger":{"resistances":["Иммунитет к яду","Физический урон ×0,40 (−60%)","Урон от падения ×0,20 (−80%)"],"features":["Автономная боевая логика.","При отдыхе восстанавливает здоровье; скорость восстановления 4 HP/с."],"source":"src/mobs/Aquatic_Mob.h; src/mobs/Honey_Badger_Rules.h"},
+  "honey_badger":{"category":"Боссы","resistances":["Иммунитет к яду","Физический урон ×0,40 (−60%)","Урон от падения ×0,20 (−80%)"],"features":["Автономная боевая логика.","При отдыхе восстанавливает здоровье; скорость восстановления 4 HP/с."],"source":"src/mobs/Aquatic_Mob.h; src/mobs/Honey_Badger_Rules.h"},
   "ashen_wolf":{"damage":4,"features":["Приручается; охотится на животных и скелетов, отвечает на угрозу.","Указан урон охоты из Wild_Predation."],"source":"src/mobs/Aquatic_Mob.h; src/mobs/Wild_Predation.h"},
   "dappled_ocelot":{"damage":3,"features":["Охотится на мелких животных; указан урон охоты."],"source":"src/mobs/Aquatic_Mob.h; src/mobs/Wild_Predation.h"}
 }
